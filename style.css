@@ -1,0 +1,49 @@
+body {
+    background: linear-gradient(to left, #060504, #000000, #050403);
+    /* this will keep the gradient still while you scroll */
+    background-attachment: fixed; 
+    min-height: 100vh;
+    padding: 40px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#wall img {
+    width: 48px;
+    height: 84px;
+    object-fit: cover;
+    opacity: 0.75;
+    transition: 0.3s;
+}
+
+#wall img:hover{
+    opacity: 1;
+    transform: scale(1.4);
+    box-shadow: 0 0 30px #f3f2f1;
+}
+
+#wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 48px);
+    gap: 36px 48px;
+}
+
+#more {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    margin: 40px 30px;
+    padding: 5px 10px;
+    background: #faf9f8f8;
+    color: #000000;
+    border-radius: 5px;
+    border: none;
+    font-family:monospace;
+    cursor: pointer;
+    font-size: 12px;
+
+}
+
+#more:hover{
+    background-color: rgb(208, 208, 208);
+}
