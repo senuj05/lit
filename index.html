@@ -5,12 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lit</title>
     <link rel="stylesheet" href="style.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>THE GRID</h1>
-    <button id="more"> Load More </button>
+    <!-- <h1>the lit</h1> -->
+    <button id="more" aria-label="Load more">
+        <img id="moreIcon" src="plus-white.png" alt="">
+    </button> 
     <div id="wall"></div>
+
+    <dialog id="popup">
+        <img id="popupArt">
+        <h2 id="artTitle"></h2>
+        <p>Artist: <span id="artArtist"></span></p>
+        <p>Fun facts: <span id="artFunFact"></span> </p>
+        <button id="closePopupWindow">close</button>
+    </dialog>
     <script src="script.js"></script>
 </body>
 </html>

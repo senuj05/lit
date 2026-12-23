@@ -6,6 +6,7 @@ body {
     padding: 40px;
     margin: 0;
     box-sizing: border-box;
+    font-family: inherit;
 }
 
 #wall img {
@@ -19,7 +20,7 @@ body {
 #wall img:hover{
     opacity: 1;
     transform: scale(1.4);
-    box-shadow: 0 0 30px #f3f2f1;
+    box-shadow: 0 0 30px #f3f2f1bc;
 }
 
 #wall {
@@ -28,22 +29,130 @@ body {
     gap: 36px 48px;
 }
 
+
+h1 {
+    color: #faf9f8f8;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    margin: 0 0 30px;
+    text-align: center;
+}
+
 #more {
     position: fixed;
     bottom: 24px;
     right: 24px;
-    margin: 40px 30px;
-    padding: 5px 10px;
-    background: #faf9f8f8;
-    color: #000000;
-    border-radius: 5px;
-    border: none;
-    font-family:monospace;
-    cursor: pointer;
-    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
 
+    padding: 10px 10px;
+    background: #14100d;
+    color: #faf9f8;
+    border: 1px solid #3a3029;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#moreIcon {
+    width: 10px;
+    height: 10px;
 }
 
 #more:hover{
-    background-color: rgb(208, 208, 208);
+    background-color: rgb(17, 17, 17);
+    box-shadow: 0 0 30px #16161666;
+}
+
+
+/* styling the popup window */
+#popup {
+    background: #000000;
+    color: #faf9f8;
+    border: 1px solid #160401;
+    border-radius: 5px;
+    padding: 40px;
+    max-width: 480px;
+    width: 90vw;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+#popupLayout {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+#popup::backdrop{
+    background:rgba(0, 0, 0, 0.8) ;
+}
+
+#popupArt {
+    max-width: 55%;
+    max-height: 65vh;
+}
+
+#popupText {
+    flex: 1;
+}
+
+#artTitle {
+    font-size: 14px;
+    color: #b6b3b1;
+    line-height: 1.1px;
+    font-family:system-ui, sans-serif;
+}
+
+#artArtist {
+    margin:  0 0 20px;
+    opacity: 0.7;
+    font-size: 12px;
+    color: #b6b3b1;
+}
+
+#artFunFact {
+    color: #b6b3b1;
+    font-size: 12px;
+    margin: 0 0 32px;
+}
+
+#funFactLabel {
+    font-family: system-ui, sans-serif;
+    font-size: 12px;
+    color: #0c0700;
+    margin: 0 0 4px;
+}
+
+#popup p{
+     font-family: system-ui, sans-serif;
+     font-size: 12px
+}
+#closePopUpWindow {
+    color: #faf9f8;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 12px;
+    background: #040000;
+
+}
+
+#closePopUpWindow:hover {
+    background: #7d5d46;
+}
+
+@media (max-width: 700px) {
+    #popupLayout {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #popupArt {
+        max-width: 100%;
+        max-height: 45vh;
+    }
 }
