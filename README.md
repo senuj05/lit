@@ -4,6 +4,8 @@ A dark, minimal art wall that fills your screen with public-domain artworks
 from the Cleveland Museum of Art. Hover over a piece to bring it forward,
 click it to see the title, artist and a fun fact.
 
+<img width="1595" height="1010" alt="Screenshot 2026-12-23 at 1 13 58 PM" src="https://github.com/user-attachments/assets/bb5c12b9-5e55-4a79-ab63-69f3c8ec1a55" />
+
 **Live site:** https://lit-snowy.vercel.app/
 
 ## Features
